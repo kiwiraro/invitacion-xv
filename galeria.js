@@ -40,8 +40,8 @@ function cargarTurno() {
     img.src = foto.src;
     img.alt = foto.alt;
 
-    caption.innerHTML =
-      `<small>Mis XV Años</small>${foto.titulo}`;
+   // caption.innerHTML =
+     // `<small>Mis XV Años</small>${foto.titulo}`;
   });
 
   console.log(`Turno ${turno + 1} de ${totalTurnos}`);
