@@ -26,7 +26,7 @@ const rotations = [
 const fotografias = Array.from({ length: totalFotos }, (_, i) => ({
   src: `imagenes/foto${i + 1}.jpeg`,
   alt: `Fotografía ${i + 1}`,
- // titulo: `Recuerdo ${i + 1}`
+  titulo: `Recuerdo ${i + 1}`
 }));
 
 function cargarTurno() {
@@ -40,8 +40,8 @@ function cargarTurno() {
     img.src = foto.src;
     img.alt = foto.alt;
 
-   // caption.innerHTML =
-     // `<small>Mis XV Años</small>${foto.titulo}`;
+   caption.innerHTML =
+     `<small>Mis XV Años</small>${foto.titulo}`;
   });
 
   console.log(`Turno ${turno + 1} de ${totalTurnos}`);
